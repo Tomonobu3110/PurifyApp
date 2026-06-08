@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <EditText
+            android:id="@+id/editTextMoyamoya"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="モヤモヤを書いて下さい"/>
+
+        <Button
+            android:id="@+id/buttonPurify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="浄化する"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textSmoke"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:textColor="#888888"
+        android:textSize="24sp"
+        android:layout_gravity="center"/>
+
+</FrameLayout>
